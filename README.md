@@ -1,2 +1,2 @@
-# smartphone-ios-
+# smartphone-ios
 iOS development project
